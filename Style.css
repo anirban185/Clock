@@ -1,0 +1,9 @@
+#canvas {
+    border: black 2px solid;
+    max-height: 96%;
+    max-width: 96%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
